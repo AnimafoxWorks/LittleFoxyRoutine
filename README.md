@@ -9,7 +9,7 @@
 ## ¿Qué es LittleFoxyRoutine?
 
 
-LittleFoxyRoutine la describiría como una app creada para ayudarte a manejar mejor tu tiempo de manera simple.
+LittleFoxyRoutine la describiría como una app para ANDROID creada para ayudarte a manejar mejor tu tiempo de manera simple.
 
 Básicamente, planeas tu rutina, cuánto tiempo quieres invertir en cada cosa, inicias tu rutina y te olvidas de ella hasta que te avise.
 
