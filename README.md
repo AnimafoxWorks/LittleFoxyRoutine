@@ -1,162 +1,118 @@
-# 🦊 LittleFoxyRoutine
-
-> ⚠️ **THIS APP IS A PROTOTYPE — PLEASE READ BEFORE USING**
-
-LittleFoxyRoutine is an application designed to help you organize your day by creating and managing personalized daily routines.
-
-The goal of this project is to provide a simple system for planning your activities, managing tasks and keeping track of your daily schedule.
-
-### ⚠️ Important Notice
-
-Please keep in mind that **this application is still a prototype and contains known bugs and unfinished features.**
-
-Unfortunately, I currently don't have enough time to continue working on the project or fix all its existing issues. Nevertheless, I'm leaving it publicly available in case someone finds it useful in its current state.
-
-Feel free to explore it, experiment with it or use it as inspiration for your own projects!
-
-Just remember that things might not always work as expected. :3
-
----
-
-## 📸 Preview
+# <div align="center">🦊 LittleFoxyRoutine 🦊</div>
 
 <p align="center">
-  <img width="250" alt="LittleFoxyRoutine Preview" src="https://github.com/user-attachments/assets/75fd0599-4127-4b1f-bdb8-6ca86c9fe2e7" />
+  <i>Una forma sencilla de organizar tu tiempo y tus rutinas.</i>
 </p>
 
 ---
 
-## 📜 Complete Changelog
+## ¿Qué es LittleFoxyRoutine?
+
+
+LittleFoxyRoutine la describiría como una app creada para ayudarte a manejar mejor tu tiempo de manera simple.
+
+Básicamente, planeas tu rutina, cuánto tiempo quieres invertir en cada cosa, inicias tu rutina y te olvidas de ella hasta que te avise.
+
+Esto te evita tener que poner manualmente diferentes temporizadores.
+
+Y además, puedes guardar tus rutinas para no tener que rehacerlas al día siguiente.
+
+---
+
+## LO MÁS GRANDE DE ESTA APP
+
+<p align="center">
+  <strong>ESTA APP NO PIDE NADA DE TI.</strong>
+</p>
+
+Aparte de que te ayuda a llevar mejores rutinas, no pide suscripciones raras, no tiene anuncios, no te pide conectarte a una nube ni iniciar sesión, no te pide cookies, no pide permisos raros ni pagos extras.
+
+La app corre únicamente en tu dispositivo y no tiene conexión a Internet.
+
+---
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+         <img width="220" src="https://github.com/user-attachments/assets/251b04dd-2d0a-4b9f-85ef-ae977983fa33" alt="Loading Foxy" />
+      </td>
+      <td align="center">
+        <img width="220" src="https://github.com/user-attachments/assets/41c4b09f-2314-4719-abb3-d1433aff2d14" alt="Mainapp" />
+      </td>
+      <td align="center">
+       <img width="220" src="https://github.com/user-attachments/assets/69f07260-13e4-4e12-9d40-0a81c2e7ea5f" alt="Optionsmain" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## ☕ ¿Quieres apoyar el proyecto?
+
+Lo agradecería eternamente si me compras o donas alguna cosilla aquí:
+
+<p align="center">
+  <a href="https://ko-fi.com/animafoxworks">
+    <strong>☕ Ko-Fi - AnimaFoxWorks</strong>
+  </a>
+</p>
+
+Gracias por tu consideración y espero que esta app te ayude con tus proyectos.
+
+Un cordial saludo,
+
+**- Fox**
+
+---
+
+## Preguntas :
 
 <details>
-<summary><strong>View version history (V.0.00.1 → V.0.01.3)</strong></summary>
+<summary><h2>¿Por qué?</h2></summary>
 
-<br>
+Por dos motivos: el primero, mi pareja necesitaba una app para echarle una mano a organizar mejor su tiempo y que fuera cómoda.
 
-<details>
-<summary><strong>V.0.01.3</strong></summary>
-
-**Known Issues — November 15, 2026**
-
-- **Notifications:** Avoid interacting with the notification controls. The "Add 5 min" and "Next Task" buttons can be used, but the Pause button does not work correctly.
-- **High battery consumption:** The app may consume a significant amount of battery while a routine is active. The exact cause is still unknown, but it may be related to the internal task timer and alarm system.
-- **Prototype status:** This project is still a prototype. I need more experience and may return to it in the future.
+El segundo... Hoy en día es imposible encender una app y usarla directamente sin 80 pasos innecesarios, sin acabar frustrándote, tirando el móvil por una ventana y lanzándole un ladrillo de camino al suelo.
 
 </details>
-
 <details>
-<summary><strong>V.0.01.2</strong></summary>
+<summary><h2>¿Es gratis? - SÍ</h2></summary>
 
-- Created and implemented the app preview image.
+Sí, lo es, y de verdad que no hay nada raro, excepto que a lo mejor la app tiene fallos en cuanto a funcionamiento. Al fin y al cabo, es literalmente mi segunda app y ha sido creada con todas las ayudas que he podido coger.
 
-</details>
+###  Sin anuncios
 
-<details>
-<summary><strong>V.0.01.1</strong></summary>
+Ya me jodería querer ser más eficiente con mi tiempo y que me salte un anuncio de 2 minutos de un juego de móvil de brainrot.
 
-- Added notification alerts.
-- T9 miscellaneous fixes.
-- Introduced new bugs (currently unresolved).
+###  Sin cookies
 
-</details>
+Quiero mirar por mis usuarios. Si esto significa que no recibo ni un duro, prefiero vuestra seguridad a mi ganancia.
 
-<details>
-<summary><strong>V.0.01.0</strong></summary>
+###  Sin suscripciones
 
-- Redesigned the Sci-Fi theme.
-- Added notification settings.
-- Attempted to fix notification issues.
+Es estúpido pagar mensualmente por esto, lol. Te sale mejor comprarme algo en mi tienda; al menos ahí te llevas algo tú ;)
 
-</details>
+###  Sin inicios de sesión raros
 
-<details>
-<summary><strong>V.0.00.9</strong></summary>
+No quiero haceros pasar por eso, ya que la app es offline. Además, no quiero tus datos.
 
-- Notification issues (still unresolved):
-  - The app behaves unexpectedly when using the Pause button.
-- Added new themes.
-- Added alarm settings.
+###  Sin Premium
 
-</details>
+Mismo motivo que las suscripciones. Además, ¿qué coño añado a la versión Premium? ¿Un zorro de oro y un tema llamado VIP? No, si queréis os lo doy, pero ya está.
 
-<details>
-<summary><strong>V.0.00.8</strong></summary>
+---
 
-- Fixed the alarm system (T4).
-- Added task movement functionality.
-- Renamed the application to LittleFoxyRoutine.
+Si quieres pagarme algo, puedes hacerlo por mi Ko-Fi. Píllate algo digital y así recibes alguna cosa chula, pero si no quieres rodeos, pues hay una opción de donar.
 
-</details>
-
-<details>
-<summary><strong>V.0.00.7</strong></summary>
-
-- Foxy can now talk when tapped.
-- After 10 interactions, Foxy changes into Snowy.
-- Miscellaneous fixes.
-- Added local data storage.
-
-</details>
-
-<details>
-<summary><strong>V.0.00.6</strong></summary>
-
-- Miscellaneous fixes.
-- Foxy and Snowy (the little foxes) have arrived in the app!
-
-</details>
-
-<details>
-<summary><strong>V.0.00.5</strong></summary>
-
-- Designed the app's visual style and theme, inspired by TheFoxArk.
-- Fixed minor bugs.
-- Added new systems.
-- Improved the user interface.
-
-</details>
-
-<details>
-<summary><strong>V.0.00.4</strong></summary>
-
-- Added timeline saving and exporting.
-- Improved and redesigned the Timeline Bar.
-- Added a settings window with new options and features.
-
-</details>
-
-<details>
-<summary><strong>V.0.00.3</strong></summary>
-
-- Fixed Timeline Bar issues.
-- Added timeline saving functionality.
-- Started experimenting with colors and themes (T1).
-
-</details>
-
-<details>
-<summary><strong>V.0.00.2</strong></summary>
-
-- Improved the Timeline Bar.
-- Added more flexible time settings and adjustments.
-- Fixed miscellaneous bugs.
-
-</details>
-
-<details>
-<summary><strong>V.0.00.1</strong></summary>
-
-- First release of LittleFoxyRoutine.
-- Established the initial structure, systems and core functionality.
-
-</details>
+**Muchas gracias otra vez.**
 
 </details>
 
 ---
 
-*Thank you for checking out LittleFoxyRoutine!*
-
-*Maybe one day Foxy and Snowy will return with a better version. 🦊*
-
-**Full Changelog**: https://github.com/AnimafoxWorks/LitleFoxyRoutine/commits/Routine
+<p align="center">
+  <strong>🦊 LittleFoxyRoutine</strong><br>
+  <i>Hecha para simplificar tus rutinas.</i>
+</p>
